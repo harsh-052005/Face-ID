@@ -1,0 +1,9 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Face ID · Attendance</title><link rel="stylesheet" href="style.css"><script defer src="face-api.min.js"></script><script defer src="app.js"></script></head><body>
+<header><b class="brand"><span>✓</span> Face ID</b><span>Attendance station</span></header>
+<main><nav class="tabs" aria-label="Workspace"><button id="check" aria-pressed="true">Attendance register</button><button id="enroll" aria-pressed="false">Enrollment database</button></nav><div class="intro"><h1 id="heading">Attendance register</h1><time id="date"></time></div>
+<div class="layout"><section class="panel"><h2 id="actionTitle">Mark attendance</h2>
+<div class="camera"><video id="video" autoplay muted playsinline hidden></video><div class="frame"></div><b id="offline">Camera off</b></div>
+<div id="form" hidden><label>Full name<input id="person" maxlength="80" autocomplete="off"></label><label>Student or staff ID<input id="identifier" maxlength="60" autocomplete="off"></label><label class="consent"><input type="checkbox" id="consent">I agree to store my face template in this browser for attendance.</label></div>
+<p id="message" role="status">Start the camera to check in with your enrolled face.</p>
+<button id="capture" class="primary">Start camera</button> <button id="stop" hidden>Stop camera</button></section>
+<section class="panel log"><div class="title"><h2 id="listTitle">Check-in history</h2><strong id="count">0</strong></div><div id="records"></div></section></div></main></body></html>
